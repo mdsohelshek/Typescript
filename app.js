@@ -44,7 +44,6 @@ var User = /** @class */ (function () {
         this.DOB = DOB;
     }
     User.prototype.Print = function () {
-        console.log("print");
         console.log(this.name);
         console.log(this.password);
         console.log(this.DOB);
@@ -58,7 +57,7 @@ var ADMIN = /** @class */ (function (_super) {
     }
     ADMIN.prototype.PrintAdmin = function () {
         console.log("print2");
-        console.log(this.name, this.password, this.DOB);
+        console.log(this.name, this.DOB);
     };
     return ADMIN;
 }(User));

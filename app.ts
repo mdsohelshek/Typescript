@@ -40,7 +40,6 @@ class User {
     constructor(public name:string,private password:string,public DOB:number){
     }   
     Print(){
-        console.log("print")
         console.log(this.name)
         console.log(this.password)
         console.log(this.DOB)
@@ -53,7 +52,7 @@ class ADMIN extends User{
 
     PrintAdmin(){
         console.log("print2")
-        console.log(this.name,this.password,this.DOB)
+        console.log(this.name,this.DOB)
     }
 }
 
